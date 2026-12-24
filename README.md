@@ -4,9 +4,10 @@ Sitio web real que desarrollé de forma independiente para un negocio de servici
 
 **Sitio en vivo:** https://senatinomultiservicios.com/
 
-| Escritorio | Móvil |
-|---|---|
-| ![Vista de escritorio](docs/escritorio.png) | ![Vista móvil](docs/movil.png) |
+<p align="center">
+  <img src="docs/escritorio.png" width="560" alt="Vista de escritorio">
+  <img src="docs/movil.png" width="190" alt="Vista móvil">
+</p>
 
 ## El problema
 El cliente quería que más personas conocieran sus servicios y poder promocionarse, con una forma simple de recibir consultas y pedidos de presupuesto.
